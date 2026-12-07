@@ -159,12 +159,12 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 ## 技术栈
 
-| | |
-| --- | --- |
-| **前端** | Next.js · React · Vue · Tailwind CSS · Framer Motion · React Native · Flutter |
-| **语言** | TypeScript · Python · Go · Node.js |
-| **数据** | PostgreSQL · Redis · SQLite · pgvector |
-| **基础设施** | Docker · Linux · Nginx · Vercel · Cloudflare · GitHub Actions · NixOS · 阿里云 / 腾讯云 |
+<table>
+<tr><td><b>前端</b></td><td><img src="./badges/nextjs.svg" height="20" alt="Next.js"> <img src="./badges/react.svg" height="20" alt="React"> <img src="./badges/vue.svg" height="20" alt="Vue"> <img src="./badges/tailwind.svg" height="20" alt="Tailwind CSS"> <img src="./badges/framer.svg" height="20" alt="Framer Motion"> <img src="./badges/rn.svg" height="20" alt="React Native"> <img src="./badges/flutter.svg" height="20" alt="Flutter"></td></tr>
+<tr><td><b>语言</b></td><td><img src="./badges/typescript.svg" height="20" alt="TypeScript"> <img src="./badges/python.svg" height="20" alt="Python"> <img src="./badges/go.svg" height="20" alt="Go"> <img src="./badges/node.svg" height="20" alt="Node.js"></td></tr>
+<tr><td><b>数据</b></td><td><img src="./badges/postgres.svg" height="20" alt="PostgreSQL"> <img src="./badges/redis.svg" height="20" alt="Redis"> <img src="./badges/sqlite.svg" height="20" alt="SQLite"> <img src="./badges/pgvector.svg" height="20" alt="pgvector"></td></tr>
+<tr><td><b>基础设施</b></td><td><img src="./badges/docker.svg" height="20" alt="Docker"> <img src="./badges/linux.svg" height="20" alt="Linux"> <img src="./badges/nginx.svg" height="20" alt="Nginx"> <img src="./badges/vercel.svg" height="20" alt="Vercel"> <img src="./badges/cloudflare.svg" height="20" alt="Cloudflare"> <img src="./badges/actions.svg" height="20" alt="GitHub Actions"> <img src="./badges/nixos.svg" height="20" alt="NixOS"></td></tr>
+</table>
 
 ## 开源与协作
 

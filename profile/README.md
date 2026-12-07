@@ -8,7 +8,7 @@
 
 一个由设计师和工程师组成的独立团队，把简单的想法折射成无限可能。
 
-[官网](https://www.aprism.top) · [知识库](https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef) · [hello@aprism.top](mailto:hello@aprism.top) · [QQ 群](https://qm.qq.com/q/bd6sT0by1i)
+[官网](https://www.aprism.top) · [知识库](https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef) · [联系我们](mailto:hello@aprism.top) · [加入我们](mailto:hr@aprism.top) · [QQ 群](https://qm.qq.com/q/bd6sT0by1i)
 
 </div>
 
@@ -115,6 +115,33 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 </td>
 </tr>
+
+<tr>
+<td width="50%">
+
+### 📡 Telltale
+
+**自托管的 Mac 在线状态页**。
+
+实时展示在听什么、开着哪个网站、终端跑什么，配 SwiftUI 菜单栏客户端 + Cloudflare Worker 后端。
+
+`Swift` `SwiftUI` `Cloudflare Workers` `D1` `Ed25519`
+
+[仓库](https://github.com/AperturePrism/telltale)
+
+</td>
+<td width="50%">
+
+### 💬 关于 Telltale 的设计
+
+**客户端原生，不是守护脚本** —— 要读电池、锁屏、空闲时间和前台应用，脚本做不可靠。
+
+**Ed25519 设备认证** —— 服务器只存公钥，客户端配置泄露也伪造不了别人的状态。
+
+**源头最小化暴露** —— 浏览器只报 host 不报完整 URL，终端只报进程名不报参数。
+
+</td>
+</tr>
 </table>
 
 ## 团队
@@ -159,13 +186,13 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 | --- | --- |
 | 官网 | https://www.aprism.top |
 | 知识库 | https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef |
-| 邮箱 | hello@aprism.top |
+| 邮箱 | hello@aprism.top（合作）/ hr@aprism.top（招聘） |
 | QQ 群 | 1072677162 · [加群链接](https://qm.qq.com/q/bd6sT0by1i) |
 | Discord | https://discord.gg/NmGyMkwfPT |
 | Telegram | https://t.me/apertureprism |
 | Bilibili | https://space.bilibili.com/3546606987119349 |
 
-**我们在招人** —— 前端、后端、AI 应用、运维/安全方向。远程优先，弹性时间。投递到 hello@aprism.top。
+**我们在招人** —— 前端、后端、AI 应用、运维/安全方向。远程优先，弹性时间。投递到 **hr@aprism.top**。
 
 ---
 
@@ -173,6 +200,6 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 **开放 · 开源 · 共享**
 
-<sub>© 2024-2026 AperturePrism · 光圈棱镜</sub>
+<sub>© 2025-2026 AperturePrism · 光圈棱镜</sub>
 
 </div>

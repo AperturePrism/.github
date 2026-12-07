@@ -132,13 +132,12 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 ## 技术栈
 
-**前端**　`Next.js`　`React`　`Vue`　`Tailwind CSS`　`Framer Motion`　`React Native`　`Flutter`
-
-**语言**　`TypeScript`　`Python`　`Go`　`Node.js`
-
-**数据**　`PostgreSQL`　`Redis`　`SQLite`　`pgvector`
-
-**基础设施**　`Docker`　`Linux`　`Nginx`　`Vercel`　`Cloudflare`　`GitHub Actions`　`NixOS`
+| | |
+| --- | --- |
+| **前端** | Next.js · React · Vue · Tailwind CSS · Framer Motion · React Native · Flutter |
+| **语言** | TypeScript · Python · Go · Node.js |
+| **数据** | PostgreSQL · Redis · SQLite · pgvector |
+| **基础设施** | Docker · Linux · Nginx · Vercel · Cloudflare · GitHub Actions · NixOS · 阿里云 / 腾讯云 |
 
 ## 开源与协作
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.aprism.top/images/team/logo.png" width="88" alt="AperturePrism" />
+<img src="./logo.png" width="120" alt="AperturePrism" />
 
 # 光圈棱镜 · AperturePrism
 
@@ -8,7 +8,7 @@
 
 一个由设计师和工程师组成的独立团队，把简单的想法折射成无限可能。
 
-[官网](https://www.aprism.top) · [知识库](https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef) · [octocat@aprism.top](mailto:hello@aprism.top) · [QQ 群](https://qm.qq.com/q/bd6sT0by1i)
+[官网](https://www.aprism.top) · [知识库](https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef) · [hello@aprism.top](mailto:hello@aprism.top) · [QQ 群](https://qm.qq.com/q/bd6sT0by1i)
 
 </div>
 

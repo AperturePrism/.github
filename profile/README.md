@@ -132,12 +132,13 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 ## 技术栈
 
-<table>
-<tr><td><b>前端</b></td><td><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square" alt="Next.js" height="20"> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square" alt="React" height="20"> <img src="https://img.shields.io/badge/Vue-41B883?style=flat-square" alt="Vue" height="20"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square" alt="Tailwind" height="20"> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square" alt="Flutter" height="20"> <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square" alt="React_Native" height="20"></td></tr>
-<tr><td><b>语言</b></td><td><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square" alt="TypeScript" height="20"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python" height="20"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square" alt="Go" height="20"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square" alt="Node.js" height="20"></td></tr>
-<tr><td><b>数据</b></td><td><img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square" alt="PostgreSQL" height="20"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square" alt="Redis" height="20"> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite" height="20"> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square" alt="pgvector" height="20"></td></tr>
-<tr><td><b>基础设施</b></td><td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square" alt="Docker" height="20"> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square" alt="Vercel" height="20"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square" alt="Cloudflare" height="20"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square" alt="GitHub_Actions" height="20"> <img src="https://img.shields.io/badge/NixOS-5277C3?style=flat-square" alt="NixOS" height="20"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square" alt="Linux" height="20"></td></tr>
-</table>
+**前端**　`Next.js`　`React`　`Vue`　`Tailwind CSS`　`Framer Motion`　`React Native`　`Flutter`
+
+**语言**　`TypeScript`　`Python`　`Go`　`Node.js`
+
+**数据**　`PostgreSQL`　`Redis`　`SQLite`　`pgvector`
+
+**基础设施**　`Docker`　`Linux`　`Nginx`　`Vercel`　`Cloudflare`　`GitHub Actions`　`NixOS`
 
 ## 开源与协作
 

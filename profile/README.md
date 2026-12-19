@@ -166,6 +166,61 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 <tr><td><b>基础设施</b></td><td><img src="./badges/docker.svg" height="20" alt="Docker"> <img src="./badges/linux.svg" height="20" alt="Linux"> <img src="./badges/nginx.svg" height="20" alt="Nginx"> <img src="./badges/vercel.svg" height="20" alt="Vercel"> <img src="./badges/cloudflare.svg" height="20" alt="Cloudflare"> <img src="./badges/actions.svg" height="20" alt="GitHub Actions"> <img src="./badges/nixos.svg" height="20" alt="NixOS"></td></tr>
 </table>
 
+## 合作伙伴
+
+与我们一起把想法折射成现实的朋友们。
+
+<table>
+<tr>
+<td width="50%">
+
+<img src="./partners/cuz.png" width="48" align="left" alt="Cuz Technology" />
+
+### Cuz Technology
+
+**Build Heaven。** 专注开源项目与平价 AI（Cheap AI），光圈棱镜 Aperture Prism 的合作伙伴。
+
+[GitHub](https://github.com/CuzTeam) · [X](https://x.com/CuzForTech)
+
+</td>
+<td width="50%">
+
+<img src="./partners/fishpond.png" width="48" align="left" alt="FishPond Studio" />
+
+### FishPond Studio
+
+围绕 AI、域名管理与桌面端 Agent 等多方向的开源项目开发。
+
+[官网](https://fishpond.studio) · [GitHub](https://github.com/fishpond-studio)
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<img src="./partners/furcraft.png" width="48" align="left" alt="FurCraft" />
+
+### FurCraft
+
+围绕 Minecraft 和 AI 等多领域进行开源项目开发。
+
+[官网](https://furcraft.top) · [GitHub](https://github.com/FurCraft-Official)
+
+</td>
+<td width="50%">
+
+<img src="./partners/yunian.png" width="48" align="left" alt="予念 YuNian" />
+
+### 予念 YuNian
+
+你的 AI 情绪陪伴交互软件。
+
+[官网](https://lianyu.chat/)
+
+</td>
+</tr>
+</table>
+
 ## 开源与协作
 
 我们相信开放。大部分项目开源，文档公开，欢迎外部贡献。
@@ -187,6 +242,7 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 | 官网 | https://www.aprism.top |
 | 知识库 | https://apertureprism.feishu.cn/wiki/YTcYwNObhiosqckquiIczyWRnef |
 | 邮箱 | hello@aprism.top（合作）/ hr@aprism.top（招聘） |
+| X | https://x.com/AperturePrismCN |
 | QQ 群 | 1072677162 · [加群链接](https://qm.qq.com/q/bd6sT0by1i) |
 | Discord | https://discord.gg/NmGyMkwfPT |
 | Telegram | https://t.me/apertureprism |

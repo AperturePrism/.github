@@ -174,12 +174,12 @@ P 宽松 f/1.2 · W 弱著佐 f/4 · S 源码可见 f/8 · N 非商业 f/22。�
 
 <div align="center">
 
-| | 成员 | 方向 |
-| :---: | --- | --- |
-| <img src="https://q1.qlogo.cn/g?b=qq&nk=1721822150&s=100" width="48" /> | **寒拂晴 ColdBreeze** | AI 全栈开发 & 提示词工程 |
-| <img src="https://q1.qlogo.cn/g?b=qq&nk=3655144879&s=100" width="48" /> | **赤焰鸿燏 advan10** | 运维工程师 & 前端开发者 |
-| <img src="https://q1.qlogo.cn/g?b=qq&nk=3579267163&s=100" width="48" /> | **北尘 BeiChen** | 自部署工具作者 · 前端工程师 |
-| <img src="https://q1.qlogo.cn/g?b=qq&nk=1651233735&s=100" width="48" /> | **RegadPole** | 机器人方向 · 全栈开发 |
+| | 成员 | 身份 | 方向 |
+| :---: | --- | :---: | --- |
+| <img src="https://q1.qlogo.cn/g?b=qq&nk=1721822150&s=100" width="48" /> | **寒拂晴 ColdBreeze** | 核心成员 | AI 全栈开发 & 提示词工程 |
+| <img src="https://q1.qlogo.cn/g?b=qq&nk=3655144879&s=100" width="48" /> | **赤焰鸿燏 advan10** | 核心成员 | 运维工程师 & 前端开发者 |
+| <img src="https://q1.qlogo.cn/g?b=qq&nk=3579267163&s=100" width="48" /> | **北尘 BeiChen** | 成员 | 自部署工具作者 · 前端工程师 |
+| <img src="https://q1.qlogo.cn/g?b=qq&nk=1651233735&s=100" width="48" /> | **RegadPole** | 成员 | 机器人方向 · 全栈开发 |
 
 </div>
 
